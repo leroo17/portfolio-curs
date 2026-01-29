@@ -13,7 +13,6 @@ const changeContent = (array, value) => {
     
 }
 
-
 tabButtons.forEach((tabButton, index) => {
     tabButton.addEventListener('click', (e) => {
         
